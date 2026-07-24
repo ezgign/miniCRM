@@ -1,0 +1,25 @@
+[
+    {
+        "id": "873278bd-6fef-4eca-81b2-55c4d4f1ab3f",
+        "name": "ezgi",
+        "phone": "34565789009",
+        "email": "ezgi@eatzy.co.uk",
+        "notes": []
+    },
+    {
+        "id": "fc6fad7c-6b9a-4b15-9a0b-ce2de57a0f86",
+        "name": "deneme",
+        "phone": "3546576879856",
+        "email": "deneme@gmail.com",
+        "notes": [
+            {
+                "date": "24.07.2026 21:17",
+                "text": "deneme 2"
+            },
+            {
+                "date": "24.07.2026 21:17",
+                "text": "deneme 3"
+            }
+        ]
+    }
+]
